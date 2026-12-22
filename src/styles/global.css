@@ -583,6 +583,9 @@ code {
 .grid--3 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
+.grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
 .grid--4 {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
@@ -598,6 +601,7 @@ code {
 }
 @media (max-width: 620px) {
   .grid--3,
+  .grid--2,
   .grid--4 {
     grid-template-columns: minmax(0, 1fr);
   }

@@ -27,7 +27,7 @@ export default function Rooms() {
       <PageHero
         eyebrow="Accommodation"
         title="Our Rooms"
-        sub="Comfortable, clean and secure rooms for couples, families and pilgrim groups."
+        sub="Comfortable, clean and secure rooms for couples and families."
       />
 
       <section className="section">

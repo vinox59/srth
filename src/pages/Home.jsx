@@ -35,7 +35,7 @@ function AvailabilityBar() {
       <div className="field">
         <label htmlFor="av-guests">Guests</label>
         <select id="av-guests" value={f.guests} onChange={set('guests')}>
-          {[1, 2, 3, 4, 5, 6].map((n) => (
+          {[1, 2, 3, 4].map((n) => (
             <option key={n} value={n}>
               {n} {n === 1 ? 'guest' : 'guests'}
             </option>
@@ -122,10 +122,10 @@ export default function Home() {
           <SectionTitle
             eyebrow="Accommodation"
             title="Rooms for every traveller"
-            sub="From a quiet room for two to a spacious room for the whole family or pilgrim group."
+            sub="Choose a Delux Room for two guests or a spacious Family Room for up to four guests."
           />
-          <div className="grid grid--3">
-            {ROOMS.slice(0, 3).map((r, i) => (
+          <div className="grid grid--2">
+            {ROOMS.map((r, i) => (
               <Reveal key={r.id} delay={i * 120} className="card card--flush">
                 <Photo src={`/images/rooms/${r.id}.jpg`} alt={`${r.name} at ${SITE.name}`} label={r.name} ratio="4 / 3" />
                 <div className="card__body">

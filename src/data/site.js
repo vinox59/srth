@@ -11,9 +11,9 @@ export const SITE = {
   tagline: 'Comfort · Security · Devotion',
 
   // TODO: real contact details
-  phone: '+91 00000 00000',
-  phoneHref: '+910000000000', // digits only, with country code (used for tel:)
-  whatsapp: '910000000000', // digits only, with country code (used for wa.me)
+  phone: '+91 94455 83013',
+  phoneHref: '+919445583013', // digits only, with country code (used for tel:)
+  whatsapp: '919445583013', // digits only, with country code (used for wa.me)
   email: 'stay@example.com',
   addressLines: ['Swami Ramanatha Tourist Home', '[Street / Area]', 'Rameswaram, Tamil Nadu 623526'],
   mapQuery: 'Rameswaram, Tamil Nadu', // TODO: replace with the exact address for a precise map pin
@@ -71,20 +71,11 @@ export const AMENITIES = {
 // placeholder is shown automatically).
 export const ROOMS = [
   {
-    id: 'standard-room',
-    name: 'Standard Room',
+    id: 'delux-room',
+    name: 'Delux Room',
     guests: 2,
-    size: 'Double bed',
-    desc: 'A simple, spotless room for couples and solo pilgrims who want a quiet place to rest between darshans.',
-    amenities: ['hotwater', 'wifi', 'cctv', 'desk'],
-    price: null,
-  },
-  {
-    id: 'deluxe-ac-room',
-    name: 'Deluxe AC Room',
-    guests: 3,
-    size: 'Double bed + extra bed on request',
-    desc: 'Cool, comfortable and well appointed — a restful retreat after a day under the Rameswaram sun.',
+    size: '1 extra-large double bed',
+    desc: 'A comfortable room for two guests, with one extra-large double bed for a restful stay.',
     amenities: ['ac', 'hotwater', 'wifi', 'tv', 'cctv', 'desk'],
     price: null,
   },
@@ -92,18 +83,9 @@ export const ROOMS = [
     id: 'family-room',
     name: 'Family Room',
     guests: 4,
-    size: 'Two double beds',
-    desc: 'Generous space for parents, children and elders to stay together under one roof.',
+    size: '2 extra-large double beds',
+    desc: 'A spacious room for up to four guests, with two extra-large double beds for families.',
     amenities: ['ac', 'hotwater', 'wifi', 'tv', 'parking', 'cctv', 'desk'],
-    price: null,
-  },
-  {
-    id: 'group-room',
-    name: 'Pilgrim Group Room',
-    guests: 6,
-    size: 'Multiple beds',
-    desc: 'Made for pilgrim groups and large families travelling together, with room to rest and keep everyone close.',
-    amenities: ['hotwater', 'parking', 'cctv', 'desk'],
     price: null,
   },
 ];
@@ -137,18 +119,19 @@ export const NEARBY = [
 
 // TODO: add real photos at public/images/gallery/<id>.jpg (or change src).
 // Until a file exists, a tasteful placeholder tile is shown.
-const g = (id, cat, label) => ({ id, cat, label, src: `/images/gallery/${id}.jpg` });
+const g = (id, cat, label, extension = 'jpg') => ({ id, cat, label, src: `/images/gallery/${id}.${extension}` });
 export const GALLERY = [
-  g('front-view', 'Property', 'Front view'),
-  g('deluxe-room', 'Rooms', 'Deluxe AC Room'),
+  g('front-view', 'Property', 'Front view', 'jpeg'),
+  g('delux-room-1', 'Rooms', 'Delux Room - Bedroom', 'jpeg'),
+  g('delux-room-2', 'Rooms', 'Delux Room - Twin Beds', 'jpeg'),
+  g('delux-room-3', 'Rooms', 'Delux Room - Bathroom', 'jpeg'),
+  g('delux-room-4', 'Rooms', 'Delux Room - Amenities', 'jpeg'),
   g('temple', 'Rameswaram', 'Ramanathaswamy Temple'),
-  g('reception', 'Property', 'Reception'),
+  g('reception', 'Property', 'Reception', 'jpeg'),
   g('family-room', 'Rooms', 'Family Room'),
   g('agni-theertham', 'Rameswaram', 'Agni Theertham'),
   g('corridor', 'Property', 'Corridor'),
-  g('standard-room', 'Rooms', 'Standard Room'),
   g('pamban-bridge', 'Rameswaram', 'Pamban Bridge'),
   g('parking', 'Property', 'Parking'),
-  g('group-room', 'Rooms', 'Pilgrim Group Room'),
   g('dhanushkodi', 'Rameswaram', 'Dhanushkodi'),
 ];
