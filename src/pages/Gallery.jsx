@@ -7,7 +7,7 @@ import Icon from '../components/Icon.jsx';
 import CtaBanner from '../components/CtaBanner.jsx';
 import { useEffect } from 'react';
 
-const CATS = ['All', 'Rooms', 'Property', 'Rameswaram'];
+const CATS = ['All', 'Videos', 'Rooms', 'Property', 'Rameswaram'];
 
 function Lightbox({ items, index, onClose, onNav }) {
   useEffect(() => {
@@ -43,7 +43,13 @@ function Lightbox({ items, index, onClose, onNav }) {
         <Icon name="arrow" className="flip" />
       </button>
       <figure className="lightbox__stage" onClick={(e) => e.stopPropagation()}>
-        <Photo src={g.src} alt={g.label} label={g.label} ratio="4 / 3" />
+        {g.type === 'video' ? (
+          <video className="lightbox__video" src={g.src} controls autoPlay playsInline>
+            Your browser does not support the video tag.
+          </video>
+        ) : (
+          <Photo src={g.src} alt={g.label} label={g.label} ratio="4 / 3" />
+        )}
         <figcaption>
           {g.label} · {index + 1} / {items.length}
         </figcaption>
@@ -101,7 +107,11 @@ export default function Gallery() {
                 onClick={() => setIndex(i)}
                 aria-label={`Open photo: ${g.label}`}
               >
-                <Photo src={g.src} alt={g.label} label={g.label} />
+                {g.type === 'video' ? (
+                  <video className="gallery__video" src={g.src} muted preload="metadata" playsInline />
+                ) : (
+                  <Photo src={g.src} alt={g.label} label={g.label} />
+                )}
                 <span className="gallery__cap">{g.label}</span>
               </button>
             ))}
