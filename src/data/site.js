@@ -15,8 +15,13 @@ export const SITE = {
   phoneHref: '+919445583013', // digits only, with country code (used for tel:)
   whatsapp: '919445583013', // digits only, with country code (used for wa.me)
   email: 'stay@example.com',
-  addressLines: ['Swami Ramanatha Tourist Home', '[Street / Area]', 'Rameswaram, Tamil Nadu 623526'],
-  mapQuery: 'Rameswaram, Tamil Nadu', // TODO: replace with the exact address for a precise map pin
+  addressLines: [
+    'Swami Ramanatha Tourist Home',
+    '39, Varthagan Street',
+    'Rameswaram 623526',
+    'Near Township Office and next to IOB Bank',
+  ],
+  mapQuery: '39 Varthagan Street, Rameswaram 623526',
 
   // While true, booking/enquiry forms show a "demo mode" notice because
   // nothing is sent anywhere yet. Set to false once src/services/booking.js
@@ -128,7 +133,8 @@ export const GALLERY = [
   g('delux-room-4', 'Rooms', 'Delux Room - Amenities', 'jpeg'),
   g('temple', 'Rameswaram', 'Ramanathaswamy Temple'),
   g('reception', 'Property', 'Reception', 'jpeg'),
-  g('family-room', 'Rooms', 'Family Room'),
+  g('family-room-1', 'Rooms', 'Family Room - Bedroom', 'jpeg'),
+  g('family-room-2', 'Rooms', 'Family Room - Beds', 'jpeg'),
   g('agni-theertham', 'Rameswaram', 'Agni Theertham'),
   g('corridor', 'Property', 'Corridor'),
   g('pamban-bridge', 'Rameswaram', 'Pamban Bridge'),
