@@ -126,7 +126,7 @@ export const NEARBY = [
 // Until a file exists, a tasteful placeholder tile is shown.
 const g = (id, cat, label, extension = 'jpg') => ({ id, cat, label, src: `/images/gallery/${id}.${extension}` });
 export const GALLERY = [
-  { id: 'rms-video', cat: 'Videos', label: 'SRTH Property Video', src: '/images/gallery/rms-video.mp4', type: 'video' },
+  { id: 'rms-video', cat: 'Videos', label: 'Rameswaram Video', src: '/images/gallery/rms-video.mp4', type: 'video' },
   g('front-view', 'Property', 'Front view', 'jpeg'),
   g('delux-room-1', 'Rooms', 'Delux Room - Bedroom', 'jpeg'),
   g('delux-room-2', 'Rooms', 'Delux Room - Twin Beds', 'jpeg'),
@@ -137,7 +137,7 @@ export const GALLERY = [
   g('family-room-1', 'Rooms', 'Family Room - Bedroom', 'jpeg'),
   g('family-room-2', 'Rooms', 'Family Room - Beds', 'jpeg'),
   g('agni-theertham', 'Rameswaram', 'Agni Theertham'),
-  g('corridor', 'Property', 'Corridor'),
+  g('corridor', 'Property', 'Corridor', 'jpeg'),
   g('pamban-bridge', 'Rameswaram', 'Pamban Bridge'),
   g('parking', 'Property', 'Parking'),
   g('dhanushkodi', 'Rameswaram', 'Dhanushkodi'),
